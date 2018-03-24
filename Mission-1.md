@@ -33,7 +33,7 @@ Pour ne pas utiliser des outils "facile" entre autres la vue graphique de webmin
 >   file "/etc/bind/zones/db.wt14.ephec-ti.be"; <br>
 >  };
 
-**2. named.conf.options -> On ajoute l'adresse DNS de google pour avoir un forwarder pour l'accès à internet. On ajoute également l'option listen-on ce qui permet de définir l'adresse ip qui sera utilisé en tant que DNS interne à l'entreprise.<br>
+**2. named.conf.options -> On ajoute l'adresse DNS de google pour avoir un forwarder pour l'accès à internet. On ajoute également l'option listen-on ce qui permet de définir l'adresse ip qui sera utilisé en tant que DNS interne à l'entreprise.<br>**
 > options {<br>
 >         directory "/var/cache/bind";<br>
 > <br>
@@ -48,7 +48,7 @@ Pour ne pas utiliser des outils "facile" entre autres la vue graphique de webmin
 >         listen-on-v6 { any; };<br>
 > };
 
-**3. En dernier lieu on crée le fichier db.wt"n° du groupe".ephec-ti.be<br><br>
+**3. En dernier lieu on crée le fichier db.wt"n° du groupe".ephec-ti.be**<br><br>
 > ;<br>
 > ;BIND File<br>
 > ;<br>
