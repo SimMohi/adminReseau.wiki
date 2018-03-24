@@ -84,7 +84,6 @@ Pour ne pas utiliser des outils "facile" entre autres la vue graphique de webmin
 <h3> Finalité </h3><hr>
 Pour que tout ces paramètres soient pris en compte il ne faut pas oublier de reload BIND.<br>
 > /etc/init.d/bind9 reload
-<hr>
 <h2> Web </h2>
 
 Pour le Web nous avons utilisé NGINX<br>
