@@ -2,9 +2,11 @@
 
 <h2> DNS </h2>
 <h3> Introduction </h3>
+<hr>
 Le service TCP/IP DNS (Domain Name Service) permet d'accéder à un site par son nom de domaine qualifié et non par adresse IP. Nos sites seront donc accessible avec leurs noms comme par exemple www.wt14.ephec-ti.be et non par leur adresse IP.
  
 <h3>Installation</h3>
+<hr>
 Nous avons décider de travailler avec BIND. Une image docker du dockerHub était proposé par le professeur, nous avons donc choisi de travailler avec celle-ci.<br><br>
 
 > sameersbn/bind/
@@ -21,6 +23,7 @@ Nous pouvons quand même entrer dans le container docker avec la commande suivan
 > sudo docker exec -ti bind bash
 
 <h3> Configuration </h3>
+<hr>
 Pour ne pas utiliser des outils "facile" entre autres la vue graphique de webmin nous avons décider de configurer BIND en ligne de commande. 3 fichiers principaux sont a modifier. (les chemin indiquer sont les chemin à l'intérieur du container)<br><br>
 
 * etc/bind/named.conf.local <br>
@@ -78,6 +81,10 @@ Pour ne pas utiliser des outils "facile" entre autres la vue graphique de webmin
 > b2b             IN      CNAME   web <br>
 > intranet        IN      CNAME   web <br>
 
+<h3> Finalité </h3><hr>
+Pour que tout ces paramètres soient pris en compte il ne faut pas oublier de reload BIND.<br>
+> /etc/init.d/bind9 reload
+<hr>
 <h2> Web </h2>
 
 Pour le Web nous avons utilisé NGINX<br>
