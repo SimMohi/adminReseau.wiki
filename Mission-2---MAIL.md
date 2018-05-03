@@ -7,11 +7,13 @@ Nous allons utiliser l'image suivante
 
 Nous allons charger les outils utiles au serveur mail
 
->
-> curl -o setup.sh https://raw.githubusercontent.com/tomav/docker-mailserver/master/setup.sh; chmod a+x ./setup.sh
-> curl -o docker-compose.yml https://raw.githubusercontent.com/tomav/docker-mailserver/master/docker-compose.yml.dist
-> curl -o .env https://raw.githubusercontent.com/tomav/docker-mailserver/master/.env.dist
->
+<pre>
+<code>
+ curl -o setup.sh https://raw.githubusercontent.com/tomav/docker-mailserver/master/setup.sh; chmod a+x ./setup.sh
+ curl -o docker-compose.yml https://raw.githubusercontent.com/tomav/docker-mailserver/master/docker-compose.yml.dist
+ curl -o .env https://raw.githubusercontent.com/tomav/docker-mailserver/master/.env.dist
+</code>
+</pre>
 
 Rem : Si vous n'êtes pas en su n'oubliez pas de mettre sudo devant chaque commande.
 
