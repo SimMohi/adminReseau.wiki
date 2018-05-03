@@ -37,3 +37,5 @@ Le mail de "base" est mis en place.
 
 <h3> PostfixAdmin & co </h3>
 Etat de la mise en place <br>
+
+https://www.forumfr.com/applications/core/interface/imageproxy/imageproxy.php?img=http://img15.hostingpics.net/pics/851914cagoculte.jpg&key=b28ae043934b3541cbcd681ea0f7d0905e43e3f11d52a2b9813c6fff35325282
