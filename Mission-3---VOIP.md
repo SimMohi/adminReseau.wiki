@@ -8,10 +8,11 @@ Ensuite lancer l'image
 
 > docker run -dti --name=voip2 -p 5060:5060 -p 5060:5060/udp matiuso/debisterisk
 
-Dans le docker nous allons configurer 4 fichiers qui sont : 
+Dans le docker nous allons configurer 5 fichiers qui sont : 
 
 * users.conf
 * extensions.conf
+* voicemail.conf
 * sip.conf
 * iax.conf
 
@@ -35,3 +36,51 @@ username = wwhite       ; Nom de l'utilisateur <br>
 secret=secret           ; Mot de passe <br>
 </code>
 </pre>
+
+<hr>
+**extensions.conf**
+extensions.conf servira à diriger les appels.<br>
+exemple de configuration 
+<pre>
+<code>
+[general]
+static=yes
+writeprotect=no
+clearglobalvars=no
+[globals]
+CONSOLE=Console/dsp             ; Console interface for demo
+IAXINFO=guest                   ; IAXtel username/password
+TRUNK=DAHDI/G2                  ; Trunk interface
+TRUNKMSD=1                  ; MSD digits to strip (usually 1 or 0)
+
+[work]
+exten => _6XXX,1,Dial(SIP/${EXTEN},20)
+exten => _6XXX,2,VoiceMail(${EXTEN}@work)
+
+;Numéro de la boite vocale
+exten => 600,1,VoiceMailMain(${CALLERID(num)}@work)
+</code>
+</pre>
+
+<hr>
+
+**voicemail.conf**
+Voicemail servira à la configuration des boites vocales <br>
+Exemple de configuration de voicemail
+<pre>
+<code>
+[general]
+format=wav49|gsm|wav
+;serveremail=maison-voicemail@test.com
+;attach=yes
+maxsilence=10
+silencethreshold=128
+maxlogins=3
+sendvoicemail=yes
+
+[work]
+6001 => 1234,John DOE
+6002 => 1234,Albert DUPONT
+</code>
+</pre>
+
