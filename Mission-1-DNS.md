@@ -29,56 +29,66 @@ Pour ne pas utiliser des outils "facile" entre autres la vue graphique de webmin
 * etc/bind/zones/db.wt14.ephec-ti.be (a créer) <br>
 
 **1. named.conf.local -> On ajoute une zone master pour faire de BIND9 notre serveur maître.**
- > zone "wt14.ephec-ti.be"{ <br>
->   type master; <br>
->   file "/etc/bind/zones/db.wt14.ephec-ti.be"; <br>
->  };
+<pre>
+<code>
+ zone "wt14.ephec-ti.be"{ <br>
+   type master; <br>
+   file "/etc/bind/zones/db.wt14.ephec-ti.be"; <br>
+  };
+</code>
+</pre>
 
 **2. named.conf.options -> On ajoute l'adresse DNS de google pour avoir un forwarder pour l'accès à internet. On ajoute également l'option listen-on ce qui permet de définir l'adresse ip qui sera utilisé en tant que DNS interne à l'entreprise.<br>**
-> options {<br>
->         directory "/var/cache/bind";<br>
-> <br>
->         forwarders {<br>
->                 8.8.4.4;<br>
->          };<br>
-> <br>
->         dnssec-validation auto;<br>
-> <br>
->         auth-nxdomain no;    # conform to RFC103<br>
->         listen-on {any;};<br>
->         listen-on-v6 { any; };<br>
-> };
-
+<pre>
+<code>
+ options {
+         directory "/var/cache/bind";
+ 
+         forwarders {
+                 8.8.4.4;
+          };
+ 
+         dnssec-validation auto;
+ 
+         auth-nxdomain no;    # conform to RFC103
+         listen-on {any;};
+         listen-on-v6 { any; };
+ };
+</code>
+</pre>
 **3. En dernier lieu on crée le fichier db.wt"n° du groupe".ephec-ti.be**<br><br>
-> ;<br>
-> ;BIND File<br>
-> ;<br>
-> <br>
-> $TTL 1d<br>
-> $ORIGIN wt14.ephec-ti.be.<br>
-> @       1D      IN      SOA     ns1.wt14.ephec-ti.be. root.wt14.ephec-ti.be. (<br>
->                                 1       ; serial<br>
->                                 3H      ; refresh<br>
->                                 15      ; retry<br>
->                                 1w      ; expire<br>
->                                 3h)     ;<br>
-> <br>
-> ;NS RECORDS<br>
->         IN      NS      ns1.wt14.ephec-ti.be.           ;Utilisé pour définir quels serveurs répondent pour cette zone. <br>
-> <br>
-> <br>
-> ;A Records <br>
-> ns1     IN      A       54.37.65.61                     ; Cet enregistrement fait correspondre une adresse IP à un nom de machine. <br>
-> <br>
-> <br>
-> ;Configuration WEB <br>
-> <br>
-> web             IN      A       54.37.65.61 ; VPS - JULIEN <br>
-> <br>
-> www             IN      CNAME   web <br>
-> b2b             IN      CNAME   web <br>
-> intranet        IN      CNAME   web <br>
+<pre>
+<code>
+;
+;BIND File
+;
 
+$TTL 1d
+$ORIGIN wt14.ephec-ti.be.
+@       1D      IN      SOA     ns1.wt14.ephec-ti.be. root.wt14.ephec-ti.be. (
+                                 1       ; serial
+                                 3H      ; refresh
+                                 15      ; retry
+                                 1w      ; expire
+                                 3h)     ;
+ 
+ ;NS RECORDS
+         IN      NS      ns1.wt14.ephec-ti.be.           ;Utilisé pour définir quels serveurs répondent pour cette zone. 
+ 
+ 
+ ;A Records 
+ ns1     IN      A       54.37.65.61                     ; Cet enregistrement fait correspondre une adresse IP à un nom de machine. 
+ 
+ 
+ ;Configuration WEB 
+ 
+ web             IN      A       54.37.65.61 ; VPS - JULIEN 
+ 
+ www             IN      CNAME   web <br>
+ b2b             IN      CNAME   web <br>
+ intranet        IN      CNAME   web <br>
+</code>
+</pre>
 <h3> Finalité </h3><hr>
 Pour que tout ces paramètres soient pris en compte il ne faut pas oublier de reload BIND.<br>
 > /etc/init.d/bind9 reload
