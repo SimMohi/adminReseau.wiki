@@ -20,20 +20,22 @@ allé dans la config et ouvrer la dans vim
 `vim /etc/nginx/conf.d/default.conf`
 
 Ensuite remplacer l'ancienne config par celle ci dessous
+<pre>
+<code>
+server {
+         listen 80;
 
-> server {
->         listen 80;
->
->         root /usr/share/nginx/html/www;
->         index index.html index.htm;
->
->         server_name www.wt14.ephec-ti.be;
->
->         location / {
->                 try_files $uri $uri/ =404;
->         }
->
-> } 
+         root /usr/share/nginx/html/www;
+         index index.html index.htm;
 
+         server_name www.wt14.ephec-ti.be;
+
+         location / {
+                 try_files $uri $uri/ =404;
+         }
+
+ } 
+</code>
+</pre>
 
 à adapter par rapport aux serveur (l'exemple ici est pour le www).
