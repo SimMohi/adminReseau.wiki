@@ -12,4 +12,6 @@ Meyers Humbert <br>
 Mohimont Simon <br>
 <hr>
 <h2>Table des matières</h2>
-<a href="https://github.com/SimMohi/adminReseau/wiki/Mission-1">Mission 1 DNS - WEB</a>
+<a href="https://github.com/SimMohi/adminReseau/wiki/Mission-1---WEB">Mission 1 - WEB</a>
+<a href="https://github.com/SimMohi/adminReseau/wiki/Mission-1-DNS">Mission 1 - DNS</a>
+<a href="https://github.com/SimMohi/adminReseau/wiki/Mission-2---MAIL">Mission 2 - Mail</a>
