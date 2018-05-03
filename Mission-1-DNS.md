@@ -1,5 +1,3 @@
-<h1> Mission 1 - Configuration DNS & Web</h1>
-
 <h2> DNS </h2>
 <h3> Introduction </h3>
 <hr>
