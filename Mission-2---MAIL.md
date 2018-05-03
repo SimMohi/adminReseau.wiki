@@ -37,4 +37,3 @@ Le mail de "base" est mis en place.
 
 <h3> PostfixAdmin & co </h3>
 Etat de la mise en place <br>
-![bloup](https://i.pinimg.com/originals/03/46/df/0346dfc5d1275036badfb1da5655a08e.jpg)
