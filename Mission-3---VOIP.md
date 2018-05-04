@@ -104,7 +104,7 @@ sendvoicemail=yes
 			<td>100</td>
 		</tr>
 		<tr>
-			<td>Secrétaire</td>
+			<th>Secrétaire</th>
 			<td>Gregor Clegane</td>
 			<td>400</td>
 			<td>400</td>
