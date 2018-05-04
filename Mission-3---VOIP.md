@@ -84,3 +84,78 @@ sendvoicemail=yes
 </code>
 </pre>
 
+<hr>
+<h2> Dial Plan </h2>
+
+<table>
+	<thead>
+		<tr>
+			<th>Service</th>
+			<th>Nom Employé</th>
+			<th>N°</th>
+			<th>Ligne</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td>Direction</td>
+			<td>Daenerys Targaryen</td>
+			<td>100</td>
+			<td>100</td>
+		</tr>
+		<tr>
+			<td>Secrétaire</td>
+			<td>Gregor Clegane</td>
+			<td>400</td>
+			<td>400</td>
+		</tr>
+		<tr>
+			<td>Comptables</td>
+			<td></td>
+			<td></td>
+			<td>2101 à 2299</td>
+		</tr>
+		<tr>
+			<td></td>
+			<td>Tyrion Lannister</td>
+			<td>2101</td>
+			<td></td>
+		</tr>
+		<tr>
+			<td></td>
+			<td>Cersei Lannister</td>
+			<td>2201</td>
+			<td></td>
+		</tr>
+		<tr>
+			<td>Commerciaux</td>
+			<td></td>
+			<td></td>
+			<td>2300</td>
+		</tr>
+		<tr>
+			<td></td>
+			<td>Arya Stark</td>
+			<td>2301</td>
+			<td></td>
+		</tr>
+		<tr>
+			<td></td>
+			<td>Jon Snow</td>
+			<td>2302</td>
+			<td></td>
+		</tr>
+		<tr>
+			<td></td>
+			<td>Sandor Clegane</td>
+			<td>2303</td>
+			<td></td>
+		</tr>
+		<tr>
+			<td>Ouvrier</td>
+			<td>Khal Drogo</td>
+			<td>2001</td>
+			<td>2000 à 2099</td>
+		</tr>
+	</tbody>
+</table>
