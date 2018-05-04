@@ -98,7 +98,7 @@ sendvoicemail=yes
 	</thead>
 	<tbody>
 		<tr>
-			<td>Direction</td>
+			<th>Direction</th>
 			<td>Daenerys Targaryen</td>
 			<td>100</td>
 			<td>100</td>
@@ -110,7 +110,7 @@ sendvoicemail=yes
 			<td>400</td>
 		</tr>
 		<tr>
-			<td>Comptables</td>
+			<th>Comptables</th>
 			<td></td>
 			<td></td>
 			<td>2101 à 2299</td>
@@ -128,7 +128,7 @@ sendvoicemail=yes
 			<td></td>
 		</tr>
 		<tr>
-			<td>Commerciaux</td>
+			<th>Commerciaux</th>
 			<td></td>
 			<td></td>
 			<td>2300</td>
@@ -152,7 +152,7 @@ sendvoicemail=yes
 			<td></td>
 		</tr>
 		<tr>
-			<td>Ouvrier</td>
+			<th>Ouvrier</th>
 			<td>Khal Drogo</td>
 			<td>2001</td>
 			<td>2000 à 2099</td>
