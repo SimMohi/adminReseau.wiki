@@ -23,7 +23,7 @@ Modifier le dossier .env et le docker-compose suivant votre config.
 
 Crée un compte
 
-> ./setup.sh email add utilisateur@mondomain.ex [motdepasse]
+> ./setup.sh email add utilisateur@mondomain.ex motdepasse
 
 On genère la clé DKIM pour le mail
 
