@@ -44,9 +44,15 @@ Pour ne pas utiliser des outils "facile" entre autres la vue graphique de webmin
  options {
          directory "/var/cache/bind";
  
-         forwarders {
-                 8.8.4.4;
-          };
+         acl goodclients {
+                localhost;
+                localnets;
+                54.37.65.53;  //VPS de Simon
+                54.37.65.54;  //VPS de Humbert
+                54.37.65.61;  //VPS de Julien
+        };
+        recursion yes;
+        allow-query { goodclients; };
  
          dnssec-validation auto;
  
