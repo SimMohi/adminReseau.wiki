@@ -41,18 +41,17 @@ Pour ne pas utiliser des outils "facile" entre autres la vue graphique de webmin
 **2. named.conf.options -> On ajoute l'adresse DNS de google pour avoir un forwarder pour l'accès à internet. On ajoute également l'option listen-on ce qui permet de définir l'adresse ip qui sera utilisé en tant que DNS interne à l'entreprise.<br>**
 <pre>
 <code>
- options {
+acl goodclients {
+         localhost;
+         localnets;
+         54.37.65.53;  //VPS de Simon
+         54.37.65.54;  //VPS de Humbert
+         54.37.65.61;  //VPS de Julien
+};
+options {
          directory "/var/cache/bind";
- 
-         acl goodclients {
-                localhost;
-                localnets;
-                54.37.65.53;  //VPS de Simon
-                54.37.65.54;  //VPS de Humbert
-                54.37.65.61;  //VPS de Julien
-        };
-        recursion yes;
-        allow-query { goodclients; };
+         recursion yes;
+         allow-query { goodclients; };
  
          dnssec-validation auto;
  
