@@ -38,4 +38,4 @@ server {
 </code>
 </pre>
 
-à adapter par rapport aux serveur (l'exemple ici est pour le www).
+à adapter par rapport aux serveur (l'exemple ici est pour le www)
