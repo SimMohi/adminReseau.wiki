@@ -21,6 +21,9 @@ Il faut ensuite redémarrer le service Webclient => Services => Webclient => red
 
 ![](http://puu.sh/Auwm8/87636ba98b.png)
 
+Pour se connecter, rendez vous dans "Ce Pc" => connectez un lecteur réseau => \\54.37.65.53\remote.php\webdav
+![](http://puu.sh/AuwBI/3ed79e8c21.jpg)
+
 
 
 
