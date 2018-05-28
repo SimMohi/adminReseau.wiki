@@ -1,6 +1,6 @@
 <h2> Partage de fichiers </h2>
 
-Nous avons choisi d'utiliser un système WebDAV type OwnCloud.
+Nous avons choisi d'utiliser un système WebDAV type OwnCloud. <br>
 Lancez la commande run suivante :
 
 >docker run -p 80:80 -p 443:443 -d -v/home/dam/owncloud/data:/var/www/html owncloud
