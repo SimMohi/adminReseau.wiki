@@ -7,4 +7,17 @@ Lancez la commande run suivante :
 
 Il faut ensuite se rendre à l'adresse <a>http://54.37.65.53/index.php/login</a>, créez vous ensuite un compte admin et connectez vous, vous pouvez à présent créer les utilisateurs et leurs groupes.
 
+<h2>Accès aux fichiers partagés via l’explorateur natif du système </h2>
+
+Dans un premier temps, il faut modifier le registre windows, pour cela tapez "regedit.exe" via "Exécuter".<br>
+en suivant le chemin : 
+
+>HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\WebClient\Parameters\
+
+Ensuite, modifier la valeur de "BasicAuthLevel" de 1 vers 2. ![](http://puu.sh/AuwcX/e6cba165c3.png)
+
+
+
+
+
 
