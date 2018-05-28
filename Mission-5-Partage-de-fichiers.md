@@ -15,11 +15,12 @@ et suivez le chemin :
 >HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\WebClient\Parameters\
 
 Ensuite, modifier la valeur de "BasicAuthLevel" de 1 vers 2: 
-![](http://puu.sh/AuwcX/e6cba165c3.png)
+![](http://puu.sh/AuwK3/e277dc7f30.jpg)
 
-Il faut ensuite redémarrer le service Webclient => Services => Webclient => redémarrer <br>
+Il faut ensuite redémarrer le service Webclient. <br>
+ Services => Webclient => redémarrer <br>
 
-![](http://puu.sh/Auwm8/87636ba98b.png)
+![](http://puu.sh/AuwMl/42f498558e.jpg)
 
 Pour se connecter, rendez vous dans "Ce Pc" => connectez un lecteur réseau => \\\54.37.65.53\remote.php\webdav
 ![](http://puu.sh/AuwBI/3ed79e8c21.jpg)
