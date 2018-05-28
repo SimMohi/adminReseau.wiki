@@ -14,11 +14,12 @@ et suivez le chemin :
 
 >HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\WebClient\Parameters\
 
-Ensuite, modifier la valeur de "BasicAuthLevel" de 1 vers 2: <br>
+Ensuite, modifier la valeur de "BasicAuthLevel" de 1 vers 2: 
+<hr>
 ![](http://puu.sh/AuwcX/e6cba165c3.png)
 <br>
 Il faut ensuite redémarrer le service Webclient => Services => Webclient => redémarrer <br>
-<br>
+<hr>
 ![](http://puu.sh/Auwm8/87636ba98b.png)
 
 
