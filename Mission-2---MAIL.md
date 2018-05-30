@@ -15,7 +15,7 @@ Nous allons charger les outils utiles au serveur mail
 </code>
 </pre>
 
-Rem : Si vous n'êtes pas en su n'oubliez pas de mettre sudo devant chaque commande.
+Rem : Si vous n'êtes pas en su n'oubliez pas de mettre "sudo" devant chaque commande.
 
 Modifier le dossier .env et le docker-compose suivant votre config.
 
