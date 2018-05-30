@@ -3,7 +3,7 @@
 <hr>
 Le service TCP/IP DNS (Domain Name Service) permet d'accéder à un site par son nom de domaine qualifié et non par adresse IP. Nos sites seront donc accessible avec leurs noms comme par exemple www.wt14.ephec-ti.be et non par leur adresse IP.
  
-<h3>Installations</h3>
+<h3>Installation</h3>
 <hr>
 Nous avons décider de travailler avec BIND. Une image docker du dockerHub était proposé par le professeur, nous avons donc choisi de travailler avec celle-ci.<br><br>
 
