@@ -39,7 +39,7 @@ secret=secret           ; Mot de passe <br>
 
 <hr>
 **extensions.conf**
-extensions.conf servira à diriger les appels.<br>
+servira à diriger les appels.<br>
 exemple de configuration 
 <pre>
 <code>
@@ -120,75 +120,165 @@ sendvoicemail=yes
 <hr>
 <h2> Dial Plan </h2>
 
-<table>
+<table><div>DialPlan du groupe 14</div>
 	<thead>
 		<tr>
 			<th>Service</th>
 			<th>Nom Employé</th>
 			<th>N°</th>
-			<th>Ligne</th>
+			<th>VoiceMail</th>
 		</tr>
 	</thead>
 	<tbody>
 		<tr>
 			<th>Direction</th>
 			<td>Daenerys Targaryen</td>
-			<td>100</td>
-			<td>100</td>
+			<td>5001</td>
+			<td>5001</td>
 		</tr>
 		<tr>
 			<th>Secrétaire</th>
 			<td>Gregor Clegane</td>
-			<td>400</td>
-			<td>400</td>
+			<td>5002</td>
+			<td>5002</td>
 		</tr>
 		<tr>
 			<th>Comptables</th>
 			<td></td>
+			<td>6000</td>
 			<td></td>
-			<td>2101 à 2299</td>
 		</tr>
 		<tr>
 			<td></td>
 			<td>Tyrion Lannister</td>
-			<td>2101</td>
-			<td></td>
+			<td>6001</td>
+			<td>6000</td>
 		</tr>
 		<tr>
 			<td></td>
 			<td>Cersei Lannister</td>
-			<td>2201</td>
-			<td></td>
+			<td>6002</td>
+			<td>6000</td>
 		</tr>
 		<tr>
 			<th>Commerciaux</th>
 			<td></td>
+			<td>70XX</td>
 			<td></td>
-			<td>2300</td>
 		</tr>
 		<tr>
-			<td></td>
+			<td>Commercial</td>
 			<td>Arya Stark</td>
-			<td>2301</td>
-			<td></td>
+			<td>7001</td>
+			<td>7001</td>
 		</tr>
 		<tr>
-			<td></td>
+			<td>Commercial</td>
 			<td>Jon Snow</td>
-			<td>2302</td>
+			<td>7002</td>
+			<td>7002</td>
+		</tr>
+		<tr>
+			<td>Atelier</td>
+			<td>Julien</td>
+			<td>8001</td>
+			<td>8001</td>
+		</tr>
+		<tr>
+			<th>Atelier</th>
+			<td>Humbert</td>
+			<td>8002</td>
+			<td>8002</td>
+		</tr>
+                <tr>
+			<th>Atelier</th>
+			<td>Simon</td>
+			<td>8003</td>
+			<td>8003</td>
+		</tr>
+                <tr>
+			<th>Atelier</th>
+			<td>Shantou</td>
+			<td>8004</td>
+			<td>8004</td>
+		</tr>
+	</tbody>
+</table>
+<table><div>DialPlan du groupe 2</div>
+	<thead>
+		<tr>
+			<th>Service</th>
+			<th>Nom Employé</th>
+			<th>N°</th>
+			<th>VoiceMail</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<th>Direction</th>
+			<td>Directeur</td>
+			<td>1001</td>
+			<td>1001</td>
+		</tr>
+		<tr>
+			<th>Secrétaire</th>
+			<td>Secrétaire</td>
+			<td>1002</td>
+			<td>1002</td>
+		</tr>
+		<tr>
+			<th>Bureau Comptable</th>
+			<td></td>
+			<td>2000</td>
 			<td></td>
 		</tr>
 		<tr>
 			<td></td>
-			<td>Sandor Clegane</td>
-			<td>2303</td>
-			<td></td>
-		</tr>
-		<tr>
-			<th>Ouvrier</th>
-			<td>Khal Drogo</td>
+			<td>Comptable1</td>
 			<td>2001</td>
-			<td>2000 à 2099</td>
+			<td>2000</td>
+		</tr>
+		<tr>
+			<td></td>
+			<td>Comptable2</td>
+			<td>2002</td>
+			<td>2000</td>
+		</tr>
+		<tr>
+			<th>Commerciaux</th>
+			<td></td>
+			<td>30XX</td>
+			<td></td>
+		</tr>
+		<tr>
+			<td>Commercial1</td>
+			<td>Arya Stark</td>
+			<td>3001</td>
+			<td>3001</td>
+		</tr>
+		<tr>
+			<td>Commercial2</td>
+			<td>Jon Snow</td>
+			<td>3002</td>
+			<td>3002</td>
+		</tr>
+		<tr>
+			<td>Atelier</td>
+			<td>Louis</td>
+			<td>4001</td>
+			<td>4001</td>
+		</tr>
+		<tr>
+			<th>Atelier</th>
+			<td>Justine</td>
+			<td>4002</td>
+			<td>4002</td>
+		</tr>
+                <tr>
+			<th>Atelier</th>
+			<td>Justin</td>
+			<td>4003</td>
+			<td>4003</td>
 		</tr>
 	</tbody>
 </table>
