@@ -258,7 +258,7 @@ sendvoicemail=yes
 		</tr>
 		<tr>
 			<td>Commercial2</td>
-			<td>Commercial2/td>
+			<td>Commercial2</td>
 			<td>3002</td>
 			<td>3002</td>
 		</tr>
