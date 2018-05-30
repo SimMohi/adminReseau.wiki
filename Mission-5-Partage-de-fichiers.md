@@ -1,4 +1,4 @@
-<h2> Partage de fichier </h2>
+<h2> Partage de fichiers </h2>
 
 Nous avons choisi d'utiliser un système WebDAV type OwnCloud. <br>
 Lancez la commande run suivante :
