@@ -179,7 +179,7 @@ sendvoicemail=yes
 			<td>7002</td>
 		</tr>
 		<tr>
-			<td>Atelier</td>
+			<th>Atelier</th>
 			<td>Julien</td>
 			<td>8001</td>
 			<td>8001</td>
@@ -252,18 +252,18 @@ sendvoicemail=yes
 		</tr>
 		<tr>
 			<td>Commercial1</td>
-			<td>Arya Stark</td>
+			<td>Commercial1</td>
 			<td>3001</td>
 			<td>3001</td>
 		</tr>
 		<tr>
 			<td>Commercial2</td>
-			<td>Jon Snow</td>
+			<td>Commercial2/td>
 			<td>3002</td>
 			<td>3002</td>
 		</tr>
 		<tr>
-			<td>Atelier</td>
+			<th>Atelier</th>
 			<td>Louis</td>
 			<td>4001</td>
 			<td>4001</td>
