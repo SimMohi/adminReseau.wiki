@@ -6,7 +6,7 @@ Nous allons utiliser l'image suivante
 
 Ensuite lancer l'image
 
-> docker run -dti --name=voip2 -p 5060:5060 -p 5060:5060/udp matiuso/debisterisk
+> docker run -dti --name=voip -p 5060:5060 -p 5060:5060/udp matiuso/debisterisk
 
 Dans le docker nous allons configurer 5 fichiers qui sont : 
 
